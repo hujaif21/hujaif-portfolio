@@ -5,6 +5,8 @@
 
 import { useState, useEffect, useCallback, lazy, Suspense } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
+
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -99,6 +101,7 @@ export default function App() {
         Skip to content
       </a>
 
+
       {/* Noise texture overlay */}
       <div className="noise-overlay" aria-hidden="true" />
 
@@ -154,6 +157,7 @@ export default function App() {
 
       {/* Footer */}
       <Footer />
+      <Analytics />
     </>
   );
 }
